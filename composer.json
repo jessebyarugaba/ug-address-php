@@ -1,0 +1,49 @@
+{
+  "name": "jessebyarugaba/ug-address",
+  "description": "Cascading Uganda address selector — District → County → Sub-county → Parish → Village",
+  "type": "library",
+  "license": "MIT",
+  "version": "1.0.0",
+
+  "authors": [
+    {
+      "name": "Jesse Byarugaba"
+    }
+  ],
+
+  "keywords": [
+    "uganda",
+    "address",
+    "district",
+    "county",
+    "subcounty",
+    "parish",
+    "village",
+    "location",
+    "africa"
+  ],
+
+  "homepage": "https://github.com/jessebyarugaba/ug-address-php",
+
+  "support": {
+    "issues": "https://github.com/jessebyarugaba/ug-address-php/issues",
+    "source": "https://github.com/jessebyarugaba/ug-address-php"
+  },
+
+  "require": {
+    "php": ">=7.4",
+    "ext-json": "*"
+  },
+
+  "autoload": {
+    "psr-4": {
+      "UgAddress\\": "src/"
+    }
+  },
+
+  "autoload-dev": {
+    "psr-4": {
+      "UgAddress\\Tests\\": "tests/"
+    }
+  }
+}
